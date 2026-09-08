@@ -17,10 +17,10 @@ So I started thinking, can we create an upright folding motion that keeps the st
 but without requiring the user to lift the stroller?
 So, this is the approach I explored.
 Let me explain what you just saw.
-Before folding, the only thing the parent needs to do is bring the canopy to its lowest position to achieve the most compact folded size.
+Before folding, the only thing the parent needs to do is bring the canopy to its lowest position, to achieve the most compact folded size.
 Then, the parent simply rotates the handlebar upward.
 As the handlebar rotates, the seat rotates together with it, while all four wheels remain on the ground.
-So the parent never needs to lift the stroller.
+So, the parent never needs to lift the stroller.
 As the handlebar reaches the upright position, the seat also reaches the release position.
 At this point, the seat automatically releases and folds by itself.
 Then, the parent simply pushes the handlebar downward to complete the rest of the folding process.
@@ -37,18 +37,18 @@ Another detail I considered is the footrest.
 Normally, the footrest is mounted on the front part of the frame.
 But with this folding system, the seat always folds toward the front of the stroller, whether it's parent -facing or forward -facing.
 So, when the stroller folds, the seat moves into the same space where a traditional footrest would normally be.
-That means a frame -mounted footrest would get in the way and also affect the folded size.
+That means a frame -mounted footrest would get in the way, and also affect the folded size.
 So instead I integrated a long adjustable footrest directly into the seat.
 Since it folds together with the seat, it doesn't get in the way during folding.
 And because it's part of the seat, it can still be used in both seat directions.
 The adjustment button is placed behind the footrest, so parents can easily adjust it with one hand.
-This is the rear view, showing the brake pedal detail and how it is integrated into the rear frame.
+This is the rear view, showing the brake pedal detail, and how it is integrated into the rear frame.
 Finally, here are the overall and folded dimensions.
-The key point is that the stroller can fold upright without needing to be lifted, while still keeping the folded size reasonable.
+The key point is that the stroller can fold upright, without needing to be lifted, while still keeping the folded size reasonable.
 The folded height is around 67 cm, which gives us a good balance between a compact folded size and an accessible handlebar height. So, that's basically the idea.
-I wanted to make the folding experience easier and more natural for the parent.
-The key idea is that the parent can fold and unfold the stroller without bending over, while keeping the handlebar upright.
-We've also made a quick validation mock -up to test the basic folding architecture.
-It doesn't include the detailed mechanisms yet, but so far, the basic folding structure works as expected.
-So for now, I mainly wanted to share the idea and get your thoughts.
-If you find the direction interesting, we'd be happy to explore it further together.
+I wanted to make the folding experience easier and more natural for parents.
+The key idea is that parents can fold and unfold the stroller without bending over, while keeping the handlebar upright.
+We've also made a quick validation mockup to test the basic folding architecture.
+It doesn't include the detailed mechanisms yet, but so far the basic folding structure works as expected.
+So, at this stage, I mainly wanted to share the idea and get your thoughts.
+If the direction makes sense to you, we can take it further, and develop the mechanism in more detail.
