@@ -1,0 +1,288 @@
+=== TOEIC 專案程式碼關聯與函式掃描報告 ===
+掃描時間：2026-12-26 11:45:53
+掃描根目錄名稱：Story-reading/
+已忽略資料夾：.git, .idea, .venv, .vscode, 1-Tiktok 下載, __pycache__, _trash, archive, audio, build, dist, node_modules, venv
+已忽略檔案：.DS_Store, Thumbs.db, code_deps_report.txt, project_summary.txt, scan_code_deps_程式關聯報告.py, scan_project_專案檔案總覽.py, tailwindcss.exe
+深度掃描程式檔：36 個 (HTML 1, JS 8, CSS 2, PY 20, BAT/CMD 5)
+
+=== 一、專案內資料檔／其他檔名清單（僅統計檔名與大小，未讀取內容） ===
+  - oxford_5000.csv (1.1 MB)
+  - story.json (919.5 KB)
+  - Story python/story_js_patch.md (5.0 KB)
+  - book/Atomic habits ( PDFDrive ).pdf (4.9 MB)
+  - book/The-Alchemist-Paulo-Coelho.pdf (2.2 MB)
+  - Atomic habits.txt (63 B)
+  - Story python/.translate_email.txt (22 B)
+  - Story python/2-mp3轉文字與訂正/PDF/pip install pymupdf.txt (19 B)
+  - Story python/2-mp3轉文字與訂正/correctpip.txt (60 B)
+  - Story python/2-mp3轉文字與訂正/pip/新文字文件.txt (124 B)
+  - Story python/4-訂正/1.用AI key 需安裝.txt (793 B)
+  - Story python/4-訂正/pip.txt (52 B)
+  - Story python/影片轉mp3/pip.txt (62 B)
+  - Story python/新文章1-3/.translate_email.txt (20 B)
+  - book/The Power of Implementation Intentions.txt (1.5 KB)
+
+=== 二、跨檔案反向引用總覽（快速抓疑似廢檔） ===
+
+[JS 檔被引用狀態]
+  - data-manager.js  ←  index.html
+  - oxford_cefr.js  ←  index.html
+  - quiz.js  ←  index.html
+  - router.js  ←  index.html
+  - scores-dashboard.js  ←  index.html
+  - story.js  ←  index.html
+  - timestamp-editor.js  ←  index.html
+  - web-audio-engine.js  ←  index.html
+
+[CSS 檔被引用狀態]
+  - scores-dashboard.css  ←  index.html
+  - story.css  ←  index.html
+
+[PY 檔被呼叫／import 狀態]
+  - Story python/2-mp3轉文字與訂正/PDF/PDF2.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/2-mp3轉文字與訂正/correct.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/2-mp3轉文字與訂正/mp3toword-Smart-v24.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/2-mp3轉文字與訂正/mp3toword-Smart-v25.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/2-mp3轉文字與訂正/reencode_mp3.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/3-txt更新excel/excel_txt_importer_v2_enhanced.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/3-txt更新excel/excel_txt_importer_v3_enhanced.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/4-訂正/text_corrector_v6.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/4-訂正/text_corrector_v7.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/translate_timestamp-2.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/translate_timestamp.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/影片轉mp3/FilmToMp3.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/抓文檔單字mp3/fetch_audio.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/抓文檔單字mp3/fetch_audio_yahoo (google).py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/抓文檔單字mp3/fetch_audio_yahoo-2.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/抓文檔單字mp3/fetch_audio_yahoo.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/文章的merge_to_excel.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/新文章1-3/1-excel_to_json.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/新文章1-3/2-mp3toword-Smart-v25.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+  - Story python/新文章1-3/3-translate_timestamp-2.py  ←  [無其他程式呼叫（可能是獨立雙擊工具或舊 patch 檔）]
+
+[HTML 頁面被連結狀態]
+  - index.html  ←  [無其他頁面連入（可能是首頁或獨立分頁）]
+
+=== 三、HTML 頁面詳情 ===
+
+[index.html] (109.8 KB, 2119 行)
+  Title: Reading Challenge
+  載入 CSS: story.css, scores-dashboard.css
+  載入 JS: router.js, web-audio-engine.js, story.js, oxford_cefr.js, quiz.js, scores-dashboard.js, timestamp-editor.js, data-manager.js
+  Inline 區塊: <script> 13 行 / <style> 447 行
+  外部網域: www.gstatic.com
+
+=== 四、JS 檔案詳情 ===
+
+[data-manager.js] (29.0 KB, 782 行)
+  開頭註解: Data Manager Module
+  提及專案檔案: 動態路徑(${categoryKey}-${storyKey}-notes-${new Date().toISOString()....), 動態路徑(all-notes-${new Date().toISOString().slice(0, 10)}.json), 動態路徑(reading-challenge-data-${new Date().toISOString().slice(0, 1...)
+  函式／類別 (19): showDataManager, renderDataManager, exportCurrentNote, exportAllNotes, categorizeWords, _deduplicateWords, renderReadingProgressEditor, renderLastSessionEditor, exportAllData, importData, saveWordsToStorage, formatBytes, calcStorageUsage, buildDetailRow, buildGroupSection, renderStorageViewer, _storageModalClickHandler, openStorageViewer, closeStorageViewer
+
+[oxford_cefr.js] (72.1 KB, 3 行)
+  開頭註解: Oxford 5000 CEFR word list — auto-generated / a1/a2=Easy b1/b2=Medium c1/c2=Hard
+  標記: 提及 audio/
+  函式／類別 (0): （無）
+
+[quiz.js] (318.7 KB, 7517 行)
+  開頭註解: [已遮罩長字串] / QUIZ SYSTEM — quiz.js / Phase 1: Flashcard | Phase 2: Cloze | Phase 3: Dictation
+  外部網域: raw.githubusercontent.com
+  標記: 提及 audio/
+  函式／類別 (190): _saveQuizLastSession, _loadQuizLastSession, _installAudioCtxUnlocker, _showResumeToast, _playSuccessSound, _playWrongSound, _quizPlayWord, _tts, _fetchAndPlay, _setQuizAudioSrc, _resetReplayCount, _trackReplay, playSnippet, shuffle, calcEffectiveFamiliarity, weightedSample, weightedPickFromBuckets, getNoteData, getAllNoteItems, findContextForWord, loadQuizScores, saveQuizScore, renderQuizStatsBar, buildCorrectAnswerWithDiff, pickerInitMajors, pickerPopulateCategories, pickerPopulateArticles, pickerApplySelection, pickerPreselect, _initDiffToggle, _initWeightToggle, openQuiz, _applySubpanelDefaults, updateQuizAvailableCount, closeAllSubpanels, _syncCefrButtons, _syncDiffButtons, _showEndQuizConfirm, _finishQuizEarly, updateProgress, showQuizSession, showQuizResult, startFlashcardFromArticle, startFlashcard, buildFullDeck, showFlashcard, _playWordAudio, _fcUpdateTranslationEl, startDictation, showDictationQuestion, _setAudioStatusHint, playDictationAudio, handleDictationAnswer, _dictGetActiveAreaInfo, _dictUpdateKeyHighlight, _dictResetKeyIndex, getDifficultyLabel, getWordDifficulty, filterByWordDifficulty, filterBySentenceDifficulty, startArticleQuiz, showArticleListenQuestion, getTimestampForStoryWithCache, playArticleAudio, generateSmartDistractors, _rebuildSentence, _stripPunct, _mutSoundAlike, _mutMorph, _mutSwapPrep, _mutDropWord, _mutAddWord, _mutSwapAdjacentWords, _fallbackDistractors, handleArticleListenAnswer, showArticleClozeQuestion, handleArticleClozeAnswer, startArticleRetryWrong, startDictationRetryWrong, startReorderRetryWrong ...（另有 110 項）
+
+[router.js] (3.6 KB, 90 行)
+  開頭註解: router.js — Hash-based Router for Reading Challenge / URL 格式： / #/ → 首頁 / #/major/:major → 大類 (subCategoryView) / #/category/:major/:sub → 文章列表 (categoryView) / #/story/:major/:sub...
+  函式／類別 (7): buildHash, parseHash, push, replace, current, Router, enc
+
+[scores-dashboard.js] (87.7 KB, 1870 行)
+  開頭註解: [已遮罩長字串] / SCORES DASHBOARD — scores-dashboard.js (四欄重構版) /
+  提及專案檔案: 動態路徑(learning-scores-${new Date().toISOString().slice(0,10)}.json)
+  函式／類別 (61): daysSince, _todayStr, normSentence, _escHtml, loadArticleSentTotals, saveArticleSentTotals, _getArticleSentenceTotal, _updateArticleSentenceTotal, loadItemScores, saveItemScores, loadItemScoresFromFirestore, cleanLegacyFields, recordItemResult, _calcSourceFamWithDecay, calcWordFam, calcDictationFam, calcReorderFam, calcVoiceReorderFam, _getTabConfig, getFamiliarityColor, getItemColorClass, calcArticleFamSummary, calcFamiliarity, calcNeedScore, openScoresDashboard, renderScoresDashboard, _updateSortBtnUI, _getCatSort, _sortArticlesByCat, _renderBrowserSection, _buildCatSortBtns, _rebuildCatBody, _bindCatSortBtns, _toggleSection, _buildArticleRowHtml, pillarHtml, openEditRecordsPanel, openOrganizePanel, openClearPanel, _countRecords, _updateClearDeleteBtn, _syncClearToFirestore, exportItemScores, importItemScores, renderHomeReviewBadge, saveQuizScore, _navigateToArticle, openDetailView, renderDetailView, _getItemBucketInfo, _bucketPriorityNote, buildDetailItemHtml, openDetailViewFromNote, openScoringInfoModal, closeScoringInfoModal, calcEffectiveFamiliarityBySource, _recHasPractice, calcWeightedFamiliarity, _getVal, norm, buildItem
+
+[story.js] (245.7 KB, 5758 行)
+  開頭註解: Reading Challenge SPA
+  提及專案檔案: 動態路徑(Failed to fetch story.json: ${storyRes.statusText}), 動態路徑(Failed to fetch Z_total_words.json: ${vocabRes.statusText}), 動態路徑([FIX-1] Image cache pre-filled from story.json Categories ($...), 動態路徑(custom-articles-${new Date().toISOString().slice(0,10)}.json), 動態路徑()}.json)
+  外部網域: raw.githubusercontent.com, boydyang-designer.github.io
+  標記: 提及 audio/
+  函式／類別 (175): applyReadingFontSize, applyNormalFontSize, updateNormalFontBtnsUI, initNormalFontButtons, initReadingFontSlider, findActiveSentenceIndex, isMobileDevice, setAudioTimeAccurate, showLoginView, showAppView, createListItemWithImage, _trySetImage, tryNext, showView, signIn, signOutUser, enterGuestMode, parseFirestoreData, serializeDataForStorage, mergeNotes, loadWordsFromFirestore, saveWordsToFirestore, loadWordsFromStorage, _checkStorageUsage, _showPersistentStorageAlert, safeSetItem, saveWordsToStorage, persistNotes, saveLastPlaybackState, clearLastPlaybackState, clearSubCategoryPlaybackState, getAllSavedWordsSet, getSavedWordsForCurrentStory, isWordSaved, classifyEntry, addWordToNote, showNotification, getTimestampForStory, clearTimestampCache, playSentenceSnippet, getExpansionStates, renderNoteView, _tryNoteGithub, cleanWord, findSavedWordForm, isWordMatchVariation, _iosPreUnlockTTS, _speakTTS, showAudioSourceHint, playWordAudio, updateStagingBtnState, _playStagedViaTTS, _playStagedSingleWord, playAudioSnippet, getReadingCenterIndex, applyReadingHighlightByIndex, readingModeLoop, getReadingVisibleIndex, scrollToSentenceInstant, startReadingScroll, getReadingSentenceDurationMs, setReadingIndex, applyReadingHighlight, setReadingSpeedPx, initReadingSpeedSlider, showAdjToast, activate, deactivate, speedTouchStart, speedTouchMove, speedTouchEnd, onMove, onUp, fontActivate, fontDeactivate, showSpeedToast, _toggleReadingProgressLock, initReadingProgressSlider, _readingProgressKeyStep, updateReadingProgressUI ...（另有 95 項）
+
+[timestamp-editor.js] (74.9 KB, 1684 行)
+  開頭註解: [已遮罩長字串] / TIMESTAMP EDITOR — timestamp-editor.js / 取代 audio-editor.js
+  提及專案檔案: 動態路徑(timestamp-backup-${new Date().toISOString().slice(0, 10)}.js...)
+  外部網域: raw.githubusercontent.com
+  標記: 提及 audio/
+  函式／類別 (50): loadTsOverride, saveTsOverride, getTsOverrideForTitle, setTsOverride, deleteTsOverride, applyTsOverride, loadAudioAdjustmentsFromFirestore, loadAudioAdjustments, saveAudioAdjustments, getAdjustedTiming, setAudioAdjustment, deleteAudioAdjustment, getQuizTiming, getNoteAdjustedTiming, createAudioEditBtn, openAudioEditor, closeAudioEditor, _stopEditorPreview, _renderEditorModal, _updateEditorDisplay, _playEditorPreview, escapeHtml, escapeAttr, openTsEditor, closeTsEditor, _stopTsEditorPreview, _renderTsEditorModal, _updateTsEditorDisplay, _renderDiff, _playTsEditorPreview, attachTsEditButtons, _syncEditModeUI, resetTsEditMode, isTsEditModeActive, openAudioEditorManager, _getStoryCategory, renderAudioEditorManager, _secondsToTimestamp, exportTimestampTxt, openTsCompare, closeTsCompare, clearAllAudioAdjustments, exportAudioAdjustments, importAudioAdjustments, showTsPickerDialog, onEnd, fmtTime, pad2, pad3, close
+
+[web-audio-engine.js] (19.3 KB, 442 行)
+  開頭註解: [已遮罩長字串] / WEB AUDIO ENGINE — web-audio-engine.js / 精確音檔片段播放引擎（Web Audio API）
+  函式／類別 (13): _getContext, _resumeContext, _attachContextStateWatcher, stop, _calcTailPadding, playSnippet, preload, _loadBuffer, clearCache, getCacheStatus, isSupported, unlock, WebAudioEngine
+
+=== 五、CSS 檔案詳情 ===
+
+[scores-dashboard.css] (39.6 KB, 1498 行)
+  備註: [已遮罩長字串] / SCORES DASHBOARD — scores-dashboard.css (重構版) / 包含：分類瀏覽層 + 文章細節頁 / [已遮罩長字串]
+
+[story.css] (143.8 KB, 6028 行)
+  外部網域: fonts.googleapis.com
+
+=== 六、Python 工具詳情 ===
+
+[Story python/2-mp3轉文字與訂正/PDF/PDF2.py] (4.9 KB, 132 行)
+  特徵: GUI視窗, 可獨立執行(__main__)
+  標準/第三方 import: fitz, difflib, tkinter, os, re, string
+  提及專案檔案: 外部或未見檔案(revision_log.txt), 外部或未見檔案(*.txt), 外部或未見檔案(*.pdf)
+  頂層函式 (5): select_files, extract_clean_words_from_pdf, is_typo, process_single_file, main
+
+[Story python/2-mp3轉文字與訂正/correct.py] (18.0 KB, 442 行)
+  特徵: GUI視窗, 可獨立執行(__main__)
+  標準/第三方 import: json, re, difflib, sys, os, tkinter, colorama
+  提及專案檔案: 外部或未見檔案(*.json), 外部或未見檔案(*.txt)
+  頂層函式 (6): select_file, select_multiple_files, load_ground_truth, parse_txt_file, normalize_word, correct_transcript
+
+[Story python/2-mp3轉文字與訂正/mp3toword-Smart-v24.py] (91.6 KB, 2072 行)
+  特徵: GUI視窗, 音訊處理
+  標準/第三方 import: os, re, torch, difflib, tkinter, spacy, shutil, whisper, copy, faster_whisper, traceback, soundfile
+  提及專案檔案: 外部或未見檔案(Timestamp.txt)
+  頂層函式 (12): parse_ts_line, word_diff_widgets, show_diff_dialog, build_word_index, show_edit4_dialog, assign_timestamps, format_timestamp, smart_sentence_split, scan_folder_for_mp3, backup_file, process_audio_file, show_split_logic_info
+
+[Story python/2-mp3轉文字與訂正/mp3toword-Smart-v25.py] (155.3 KB, 3577 行)
+  特徵: GUI視窗, 動態import, 音訊處理
+  標準/第三方 import: os, re, torch, difflib, tkinter, spacy, shutil, copy, whisper, traceback, faster_whisper, soundfile
+  提及專案檔案: 外部或未見檔案(Timestamp.txt), 外部或未見檔案(*Timestamp.txt), 外部或未見檔案(*.txt)
+  頂層函式 (19): parse_ts_line, word_diff_widgets, show_diff_dialog, build_word_index, show_edit4_dialog, assign_timestamps, format_timestamp, smart_sentence_split, scan_folder_for_mp3, backup_file, process_audio_file, mode5_ask_rules, mode5_check_violations, mode5_select_files_dialog, mode5_show_summary, run_mode5, load_model_by_key, show_main_launcher, show_split_logic_info
+
+[Story python/2-mp3轉文字與訂正/reencode_mp3.py] (6.7 KB, 199 行)
+  說明／開頭註解: MP3 重新編碼工具 (GUI 多選 + 直接覆蓋原檔版)
+  特徵: GUI視窗, 可獨立執行(__main__), 呼叫外部程式(subprocess)
+  標準/第三方 import: subprocess, sys, os, shutil, tkinter, re
+  提及專案檔案: 外部或未見檔案(.temp.txt), 外部或未見檔案(_Timestamp.txt)
+  頂層函式 (4): check_ffmpeg, reencode_mp3_overwrite, adjust_timestamp_overwrite, main
+
+[Story python/3-txt更新excel/excel_txt_importer_v2_enhanced.py] (21.7 KB, 580 行)
+  特徵: GUI視窗, 可獨立執行(__main__), 表格處理
+  標準/第三方 import: os, openpyxl, tkinter, re
+  提及專案檔案: 外部或未見檔案(*.txt)
+  類別 (1): CategoryDialog(__init__, on_choice_change, on_ok, on_cancel)
+  頂層函式 (7): extract_category_and_title_from_filename, get_existing_categories, scan_folder_for_txt, find_next_empty_row, check_title_exists, fill_excel_with_txt, main
+
+[Story python/3-txt更新excel/excel_txt_importer_v3_enhanced.py] (13.2 KB, 331 行)
+  特徵: GUI視窗, 可獨立執行(__main__), 表格處理
+  標準/第三方 import: os, openpyxl, tkinter, re, difflib
+  提及專案檔案: 外部或未見檔案(*.txt)
+  類別 (1): CategoryDialog(__init__, on_choice_change, on_ok, on_cancel)
+  頂層函式 (8): extract_category_and_title_from_filename, clean_timestamp_content, get_existing_categories, scan_folder_for_txt, find_next_empty_row, find_title_row, fill_excel_with_txt, main
+
+[Story python/4-訂正/text_corrector_v6.py] (45.5 KB, 1145 行)
+  說明／開頭註解: Text Corrector V5
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__), 呼叫外部程式(subprocess)
+  標準/第三方 import: tkinter, os, re, difflib, datetime, time, threading, json, pdfplumber, subprocess, sys, google, queue
+  提及專案檔案: 外部或未見檔案(*.pdf), 外部或未見檔案(*.txt)
+  類別 (5): ApiKeyWindow(__init__, _build, _toggle_show, _on_skip, _confirm, _cancel), ProgressWindow(__init__, update_progress), ReviewWindow(__init__, _build, _make_text_row, _make_ai_row, _make_edit_row, _on_toggle, _update_count, _select_all, _deselect_all, _confirm, _cancel), SummaryWindow(__init__), App(__init__, _build_ui, _choose_ref, _add_targets, _clear_targets, _run)
+  頂層函式 (15): load_saved_key, save_key, delete_saved_key, get_ai_suggestion, normalize, preserve_case, extract_pdf_sentences, load_txt, parse_segments, rebuild_txt, find_best_pdf_sentence, _find_alpha_idx, _make_parts, diff_sentences, analyze_file
+
+[Story python/4-訂正/text_corrector_v7.py] (42.5 KB, 1100 行)
+  說明／開頭註解: Text Corrector V7
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__), 呼叫外部程式(subprocess)
+  標準/第三方 import: tkinter, os, re, difflib, datetime, time, threading, json, pdfplumber, subprocess, sys, queue, google
+  提及專案檔案: 外部或未見檔案(*.pdf), 外部或未見檔案(*.txt)
+  類別 (5): ApiKeyWindow(__init__, _build, _toggle_show, _on_skip, _confirm, _cancel), ProgressWindow(__init__, update_progress), ReviewWindow(__init__, _build, _make_text_row, _make_ai_row, _make_edit_row, _on_toggle, _update_count, _select_all, _deselect_all, _confirm, _cancel), SummaryWindow(__init__), App(__init__, _build_ui, _choose_ref, _add_targets, _clear_targets, _run)
+  頂層函式 (16): load_saved_key, save_key, delete_saved_key, normalize, preserve_case, extract_pdf_sentences, extract_txt_sentences, extract_ref_sentences, load_txt, parse_segments, rebuild_txt, find_best_pdf_sentence, _find_alpha_idx, _make_parts, diff_sentences, analyze_file
+
+[Story python/translate_timestamp-2.py] (25.8 KB, 594 行)
+  說明／開頭註解: translate_timestamp.py
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__)
+  標準/第三方 import: re, time, os, threading, requests, tkinter
+  提及專案檔案: Story python/.translate_email.txt, 外部或未見檔案(*Timestamp*.txt), 外部或未見檔案(*.txt)
+  類別 (3): QuotaExceededError, NetworkError, App(__init__, safe_log, safe_progress, safe_add_chars, _add_chars, _ask_email_on_start, _build_ui, choose_files, log, set_progress, start_translation, stop_translation, _run_translation, _on_translation_done)
+  頂層函式 (7): is_chinese, is_valid_email, translate_text, load_saved_email, save_email, clear_saved_email, process_file
+
+[Story python/translate_timestamp.py] (23.2 KB, 550 行)
+  說明／開頭註解: translate_timestamp.py
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__)
+  標準/第三方 import: re, time, os, threading, requests, tkinter
+  提及專案檔案: Story python/.translate_email.txt, 外部或未見檔案(*Timestamp*.txt), 外部或未見檔案(*.txt)
+  類別 (2): QuotaExceededError, App(__init__, safe_log, safe_progress, safe_add_chars, _add_chars, _ask_email_on_start, _build_ui, choose_files, log, set_progress, start_translation, stop_translation, _run_translation, _on_translation_done)
+  頂層函式 (7): is_chinese, is_valid_email, translate_text, load_saved_email, save_email, clear_saved_email, process_file
+
+[Story python/影片轉mp3/FilmToMp3.py] (2.7 KB, 75 行)
+  特徵: GUI視窗, 可獨立執行(__main__), 呼叫外部程式(subprocess)
+  標準/第三方 import: tkinter, subprocess, os
+  頂層函式 (1): convert_videos_to_mp3
+
+[Story python/抓文檔單字mp3/fetch_audio.py] (12.8 KB, 367 行)
+  說明／開頭註解: fetch_audio.py
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__), 音訊處理
+  標準/第三方 import: re, json, time, hashlib, tempfile, requests, pathlib, datetime, concurrent, tkinter, pydub
+  提及專案檔案: 外部或未見檔案(download_log.txt), 動態組裝(*.json)
+  備註: 提及 audio/ 路徑
+  頂層函式 (11): extract_words, parse_json, parse_timestamp_txt, load_words_from_files, get_freedict_mp3, get_wiktionary_mp3, download_word, pick_files, pick_output_dir, write_log, main
+
+[Story python/抓文檔單字mp3/fetch_audio_yahoo (google).py] (19.2 KB, 482 行)
+  說明／開頭註解: fetch_audio_yahoo.py ← v3（Selenium 版）
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__)
+  標準/第三方 import: re, csv, json, time, requests, pathlib, datetime, bs4, tkinter, selenium
+  提及專案檔案: 外部或未見檔案(download_log.txt), oxford_5000.csv, 動態組裝(*.json)
+  備註: 提及 audio/ 路徑
+  頂層函式 (15): create_driver, load_oxford_csv, classify_words, extract_words, parse_json, parse_timestamp_txt, load_words_from_files, get_yahoo_mp3_url, download_mp3_bytes, download_word, pick_files, pick_output_dir, ask_levels, write_log, main
+
+[Story python/抓文檔單字mp3/fetch_audio_yahoo-2.py] (17.8 KB, 523 行)
+  說明／開頭註解: fetch_audio_yahoo.py
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__)
+  標準/第三方 import: re, csv, json, time, requests, pathlib, datetime, concurrent, bs4, tkinter
+  提及專案檔案: 外部或未見檔案(download_log.txt), oxford_5000.csv, 動態組裝(*.json)
+  備註: 提及 audio/ 路徑
+  頂層函式 (14): load_oxford_csv, classify_words, extract_words, parse_json, parse_timestamp_txt, load_words_from_files, get_yahoo_mp3_url, download_mp3_bytes, download_word, pick_files, pick_output_dir, ask_levels, write_log, main
+
+[Story python/抓文檔單字mp3/fetch_audio_yahoo.py] (20.8 KB, 610 行)
+  說明／開頭註解: fetch_audio_yahoo.py
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__)
+  標準/第三方 import: re, csv, json, time, requests, pathlib, datetime, concurrent, bs4, tkinter
+  提及專案檔案: 外部或未見檔案(download_log.txt), oxford_5000.csv, 動態組裝(*.json)
+  備註: 提及 audio/ 路徑
+  頂層函式 (15): load_oxford_csv, classify_words, extract_words, parse_json, parse_timestamp_txt, load_words_from_files, get_yahoo_mp3_url, download_mp3_bytes, download_word, pick_files, pick_output_dir, ask_levels, write_log, ask_mp3_url_update, main
+
+[Story python/文章的merge_to_excel.py] (5.1 KB, 167 行)
+  說明／開頭註解: merge_to_excel.py
+  特徵: 可獨立執行(__main__), 表格處理
+  標準/第三方 import: sys, json, os, datetime, openpyxl, shutil
+  頂層函式 (5): load_json, load_excel, get_existing_slugs, merge, main
+
+[Story python/新文章1-3/1-excel_to_json.py] (4.1 KB, 109 行)
+  特徵: GUI視窗, 可獨立執行(__main__), 表格處理
+  標準/第三方 import: pandas, json, tkinter, os
+  頂層函式 (3): clean_data, build_categories_list, convert_excel_to_json
+
+[Story python/新文章1-3/2-mp3toword-Smart-v25.py] (155.3 KB, 3577 行)
+  特徵: GUI視窗, 動態import, 音訊處理
+  標準/第三方 import: os, re, torch, difflib, tkinter, spacy, shutil, copy, whisper, traceback, faster_whisper, soundfile
+  提及專案檔案: 外部或未見檔案(Timestamp.txt), 外部或未見檔案(*Timestamp.txt), 外部或未見檔案(*.txt)
+  頂層函式 (19): parse_ts_line, word_diff_widgets, show_diff_dialog, build_word_index, show_edit4_dialog, assign_timestamps, format_timestamp, smart_sentence_split, scan_folder_for_mp3, backup_file, process_audio_file, mode5_ask_rules, mode5_check_violations, mode5_select_files_dialog, mode5_show_summary, run_mode5, load_model_by_key, show_main_launcher, show_split_logic_info
+
+[Story python/新文章1-3/3-translate_timestamp-2.py] (25.8 KB, 594 行)
+  說明／開頭註解: translate_timestamp.py
+  特徵: API/語音/網路模組, GUI視窗, 可獨立執行(__main__)
+  標準/第三方 import: re, time, os, threading, requests, tkinter
+  提及專案檔案: Story python/新文章1-3/.translate_email.txt, 外部或未見檔案(*Timestamp*.txt), 外部或未見檔案(*.txt)
+  類別 (3): QuotaExceededError, NetworkError, App(__init__, safe_log, safe_progress, safe_add_chars, _add_chars, _ask_email_on_start, _build_ui, choose_files, log, set_progress, start_translation, stop_translation, _run_translation, _on_translation_done)
+  頂層函式 (7): is_chinese, is_valid_email, translate_text, load_saved_email, save_email, clear_saved_email, process_file
+
+=== 七、批次檔／腳本檔詳情 (.bat / .command) ===
+
+[Story python/2-mp3轉文字與訂正/啟動.bat] (1.2 KB, 35 行, 編碼 utf-8-sig)
+  使用工具: python
+  呼叫檔案: 外部或未見檔案(Python.exe), 外部或未見檔案(mp3toword-Smart-v23.py)
+
+[Story python/4-訂正/啟動.bat] (450 B, 23 行, 編碼 utf-8-sig)
+  使用工具: python
+  呼叫檔案: 外部或未見檔案(text_corrector_v5.py)
+
+[Story python/影片轉mp3/執行影片轉MP3.bat] (902 B, 36 行, 編碼 utf-8-sig)
+  使用工具: ffmpeg
+  呼叫檔案: 外部或未見檔案(python.exe), 外部或未見檔案(FilmToMp3_ffmpeg版.py)
+
+[Story python/影片轉mp3/安裝ffmpeg.bat] (536 B, 20 行, 編碼 utf-8-sig)
+  使用工具: ffmpeg
+  呼叫檔案: 外部或未見檔案(執行影片轉MP3_ffmpeg版.bat)
+
+[Story python/影片轉mp3/重新安裝moviepy.bat] (832 B, 23 行, 編碼 utf-8-sig)
+  呼叫檔案: 外部或未見檔案(python.exe)
