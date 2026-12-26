@@ -4059,6 +4059,7 @@ function showSubCategories(major) {
     
     // 原本的分類項目
     const item = createListItemWithImage(category, () => showCategory(category), major);
+    if (typeof isTransferred === 'function' && storiesInMajor.filter(s => (s['分類'] || []).some(c => c.trim() === category)).every(s => isTransferred(s['標題']))) item.appendChild(transferredTag()); // 整類都搬完
     wrapper.appendChild(item);
     
     // 檢查這個分類是否有播放記錄
@@ -4186,6 +4187,7 @@ function showCategory(category) {
     // 如果找不到這篇文章的圖，就會去抓 category (如 "Atomic Habits") 的圖
     // FIX-1: 文章列表不需要圖片，傳 showThumb=false 完全跳過圖片請求
     const itemEl = createListItemWithImage(item['標題'], () => showPlayback(index), category, false);
+    if (typeof isTransferred === 'function' && isTransferred(item['標題'])) itemEl.appendChild(transferredTag()); // 已搬進 TOEIC（只是顯示，不改標題）
     titleList.appendChild(itemEl);
   });
   
